@@ -3,4 +3,6 @@
 This toolbox will allow users to control their stimulator device using a simple script.
 
 If you wish to use MAGIC in your research and work, please cite the following paper:
-Coming soon
+
+https://doi.org/10.1016/j.brs.2018.05.015
+> Saatlou, Forough Habibollahi, et al. "MAGIC: An open-source MATLAB toolbox for external control of transcranial magnetic stimulation devices." Brain Stimulation (2018).  
